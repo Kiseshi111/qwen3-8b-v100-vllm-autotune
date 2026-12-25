@@ -1,0 +1,12 @@
+{
+  "mode": "closed",
+  "concurrency": 16,
+  "rate": 2.0,
+  "num_prompts": 100,
+  "wall_s": 82.423,
+  "req_per_s": 1.213,
+  "out_tok_per_s": 310.59,
+  "e2e_p50_ms": 12163.0,
+  "e2e_p95_ms": 12210.6,
+  "e2e_p99_ms": 12211.1
+}

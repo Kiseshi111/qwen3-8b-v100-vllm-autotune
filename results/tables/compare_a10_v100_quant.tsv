@@ -1,0 +1,5 @@
+bench_file	a10_out_tok_s	v100_out_tok_s	a10_goodput_rps	v100_goodput_rps	a10_ttft_p99_ms	v100_ttft_p99_ms	a10_tpot_p99_ms	v100_tpot_p99_ms
+quant_awq_r3p0.json	673.28	-	2.630	-	452.9	-	38.4	-
+quant_awq_r4p0.json	804.65	-	3.143	-	723.4	-	63.1	-
+quant_awq_r4p5.json	818.77	-	3.198	-	826.7	-	77.9	-
+quant_awq_r5p0.json	837.18	-	2.878	-	927.5	-	83.1	-

@@ -1,0 +1,7 @@
+# 非流式 bench_simple.py：无 TTFT/TPOT/goodput；流式同口径见 compare_a10_v100.tsv
+bench	a10_out_tok_s	v100_out_tok_s	delta_pct	a10_req_s	v100_req_s	v100_e2e_p50_ms	v100_e2e_p95_ms	v100_e2e_p99_ms	note
+closed_c4	101.47	101.96	+0.5	0.396	0.398	9176.1	16920.6	19296.8	V100 FP16 与 A10 BF16 几乎持平
+closed_c8	183.16	192.32	+5.0	0.715	0.751	10194.2	10796.2	10796.8	V100 32G 略高
+closed_c16	310.37	310.59	+0.1	1.212	1.213	12163.0	12210.6	12211.1	两卡完全持平
+open_r2	420.03	422.72	+0.6	1.641	1.651	16355.1	16914.3	16984.5	A10 为 sla_r2p0.json
+open_r4	472.08	447.41	-5.2	1.844	1.748	15697.3	15957.4	15958.6	A10 为 r0_baseline.json 4.0 req/s

@@ -1,0 +1,6 @@
+bench_file	a10_out_tok_s	v100_out_tok_s	delta_pct	a10_goodput_rps	v100_goodput_rps	a10_ttft_p99_ms	v100_ttft_p99_ms	a10_tpot_p99_ms	v100_tpot_p99_ms
+closed_c4.json	101.47	109.68	8.1	0.396	0.428	531.7	507.6	38.9	41.1
+closed_c8.json	183.16	191.35	4.5	0.715	0.747	943.4	934.1	41.6	42.2
+closed_c16.json	310.37	152.77	-50.8	1.212	0.358	1873.0	49973.0	46.4	68.6
+open_r2.json	420.03	448.42	6.8	1.641	1.384	489.1	308.9	60.9	84.5
+open_r4.json	472.08	597.93	26.7	0.645	0.117	20010.7	538.7	100.4	120.2

@@ -1,0 +1,6 @@
+tag	file	request_throughput	request_goodput	output_throughput	p99_ttft_ms	p99_tpot_ms	p99_itl_ms	completed	failed
+v100_fp16_qwen3_8b	closed_c4.json	0.4284	0.4284	109.68	507.6	41.1	55.5	100	
+v100_fp16_qwen3_8b	closed_c8.json	0.7475	0.7475	191.35	934.1	42.2	59.2	100	
+v100_fp16_qwen3_8b	closed_c16.json	0.5968	0.3581	152.77	49973.0	68.6	84.3	100	
+v100_fp16_qwen3_8b	open_r2.json	1.7516	1.3838	448.42	308.9	84.5	330.2	100	
+v100_fp16_qwen3_8b	open_r4.json	2.3356	0.1168	597.93	538.7	120.2	561.3	100	
